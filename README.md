@@ -16,41 +16,63 @@ React · Next.js · TypeScript · Node · PHP · Python
 ```ts
 const nwx = {
   role: "Full-Stack Engineer",
-  builds: ["web apps", "APIs", "dashboards", "back-offices", "AI features", "payments", "infra"],
-  shipped: "products used by 1M+ registered users",
+  builds: ["web apps", "mobile apps", "APIs", "dashboards", "back-offices", "AI features", "payments", "infra"],
+  shipped: "web & mobile products used by 1M+ registered users",
   loves: ["clean architecture", "fast UIs", "solving messy problems", "prompt engineering"],
-  workflow: "AI-assisted (Claude Code, multi-agent) with tests as guardrails",
+  workflow: "AI-augmented: orchestrating agents & sub-agents, with tests as guardrails",
+  curiousAbout: ["Rust", "Go", "cybersecurity"],
   openTo: ["full-time", "freelance", "remote"],
 };
 ```
 
 ### 🚀 What I do
 
-- **Front-end** – fast, accessible interfaces in React / Next.js, component-driven, pixel-careful.
-- **Back-end & data** – REST APIs and services in Node, PHP / Laravel and Python / Django, on MySQL, PostgreSQL or MongoDB.
-- **Infra & DevOps** – Docker, Terraform, GCP, CI/CD with GitHub Actions, performance and cost tuning.
-- **AI** – LLM integrations, heavy prompt engineering, prompt A/B testing.
+- **Front-end** – fast, accessible interfaces in React / Next.js or Vue, component-driven, with smooth animations (GSAP, Framer).
+- **Back-end & data** – APIs and services in Node (Express, Fastify, Koa, AdonisJS), PHP / Laravel and Python / Django, on PostgreSQL, MySQL, MongoDB or Supabase, with Prisma.
+- **Infra & DevOps** – Docker, Terraform, GCP, Cloudflare, self-hosting with Coolify & Portainer, CI/CD with GitHub Actions, performance and cost tuning.
+- **AI** – multi-model integrations (OpenAI, Claude, Gemini, Mistral): chat, realtime, voice, RAG, OCR, vector storage, agentic workflows, heavy prompt engineering and prompt A/B testing.
 - **Payments** – Stripe, RevenueCat, Lemon Squeezy: subscriptions, one-time purchases, webhooks, or live Stripe data synced straight into Supabase, no webhook needed.
 - **End to end** – I can take a product alone from the first commit to production, or plug into a team.
 
 ### 🛠️ Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,redux,html,css,sass&perline=9" alt="front" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,django,mysql,postgres,supabase,mongodb,sqlite&perline=11" alt="back" /><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,terraform,gcp,vercel,vitest,jest,figma&perline=10" alt="tools" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/shadcn%2Fui-000?style=flat-square&logo=shadcnui&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zustand-443e38?style=flat-square" />
-  <img src="https://img.shields.io/badge/Refine-0d1117?style=flat-square" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
-  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
-  <img src="https://img.shields.io/badge/RevenueCat-F25A5A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Lemon_Squeezy-FFC233?style=flat-square&logoColor=black" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
-</p>
+<table>
+<tr><td><b>Languages</b></td><td>
+<img src="https://skillicons.dev/icons?i=ts,js,php,python,html,css" height="36" alt="Languages" /><br/>
+<img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+</td></tr>
+<tr><td><b>Front</b></td><td>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,sass,redux" height="36" alt="Front" /><br/>
+<img src="https://img.shields.io/badge/shadcn%2Fui-000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" /> <img src="https://img.shields.io/badge/Zustand-443e38?style=flat-square" alt="Zustand" /> <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query" /> <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" /> <img src="https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" /> <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" /> <img src="https://img.shields.io/badge/Refine-0d1117?style=flat-square" alt="Refine" /> <img src="https://img.shields.io/badge/i18n-26A69A?style=flat-square" alt="i18n" />
+</td></tr>
+<tr><td><b>Back</b></td><td>
+<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,django" height="36" alt="Back" /><br/>
+<img src="https://img.shields.io/badge/Fastify-000?style=flat-square&logo=fastify&logoColor=white" alt="Fastify" /> <img src="https://img.shields.io/badge/Koa-33333D?style=flat-square&logo=koa&logoColor=white" alt="Koa" /> <img src="https://img.shields.io/badge/AdonisJS-5A45FF?style=flat-square&logo=adonisjs&logoColor=white" alt="AdonisJS" /> <img src="https://img.shields.io/badge/NextAuth-6E56CF?style=flat-square" alt="NextAuth" /> <img src="https://img.shields.io/badge/Better_Auth-000?style=flat-square&logo=betterauth&logoColor=white" alt="Better Auth" /> <img src="https://img.shields.io/badge/REST_APIs-0d1117?style=flat-square" alt="REST APIs" />
+</td></tr>
+<tr><td><b>Data</b></td><td>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,prisma,sqlite" height="36" alt="Data" />
+</td></tr>
+<tr><td><b>Cloud & DevOps</b></td><td>
+<img src="https://skillicons.dev/icons?i=docker,gcp,cloudflare,vercel,netlify,githubactions,terraform" height="36" alt="Cloud & DevOps" /><br/>
+<img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" alt="Railway" /> <img src="https://img.shields.io/badge/Coolify-6B16ED?style=flat-square&logo=coolify&logoColor=white" alt="Coolify" /> <img src="https://img.shields.io/badge/Portainer-13BEF9?style=flat-square&logo=portainer&logoColor=white" alt="Portainer" />
+</td></tr>
+<tr><td><b>AI</b></td><td>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square" alt="OpenAI" /> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" /> <img src="https://img.shields.io/badge/Mistral-FA520F?style=flat-square&logo=mistralai&logoColor=white" alt="Mistral" /> <img src="https://img.shields.io/badge/ElevenLabs-000?style=flat-square&logo=elevenlabs&logoColor=white" alt="ElevenLabs" /> <img src="https://img.shields.io/badge/RAG_·_OCR_·_Realtime_·_Voice-0d1117?style=flat-square" alt="RAG · OCR · Realtime · Voice" />
+</td></tr>
+<tr><td><b>AI dev tools</b></td><td>
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" /> <img src="https://img.shields.io/badge/Cursor-000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" /> <img src="https://img.shields.io/badge/Codex-412991?style=flat-square" alt="Codex" /> <img src="https://img.shields.io/badge/Copilot-000?style=flat-square&logo=githubcopilot&logoColor=white" alt="Copilot" />
+</td></tr>
+<tr><td><b>Payments</b></td><td>
+<img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" /> <img src="https://img.shields.io/badge/RevenueCat-F25A5A?style=flat-square" alt="RevenueCat" /> <img src="https://img.shields.io/badge/Lemon_Squeezy-FFC233?style=flat-square" alt="Lemon Squeezy" />
+</td></tr>
+<tr><td><b>Testing</b></td><td>
+<img src="https://skillicons.dev/icons?i=vitest,jest" height="36" alt="Testing" /><br/>
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+</td></tr>
+<tr><td><b>Design</b></td><td>
+<img src="https://skillicons.dev/icons?i=figma,ps,ai" height="36" alt="Design" />
+</td></tr>
+</table>
 
 ### 📌 Featured
 
