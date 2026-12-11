@@ -1,38 +1,66 @@
-<h1 align="center">Hey, I'm Noah</h1>
-My projects are available here 👉 https://www.noahdrique.com/
+<div align="center">
 
-<h3 align="left">Languages and Tools:</h3>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=hey%2C+I'm+Noah+%F0%9F%91%8B;full-stack+engineer;I+ship+SaaS+products+end+to+end;AI-assisted+dev+every+day" alt="Hey, I'm Noah" />
 
-### Front
-<p align="left"> 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> 
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
-  <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> 
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> 
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>
-  <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> 
-  <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> 
+**Full-stack engineer** building products from the first commit to production.
+React · Next.js · TypeScript · Node · PHP · Python
 
-### Back
-  
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> 
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> 
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> 
+<a href="https://noahdrique.com"><img src="https://img.shields.io/badge/portfolio-1e1e2e?style=for-the-badge&logo=googlechrome&logoColor=a78bfa" alt="portfolio"/></a>
+<a href="https://linkedin.com/in/noah-drique"><img src="https://img.shields.io/badge/linkedin-1e1e2e?style=for-the-badge&logo=linkedin&logoColor=a78bfa" alt="linkedin"/></a>
 
-### Utils
-  
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> 
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> 
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> 
-  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> 
+</div>
+
+---
+
+### `$ whoami`
+
+```ts
+const noah = {
+  role: "Full-Stack Engineer",
+  shipped: "3 consumer AI SaaS · 1M+ registered users",
+  loves: ["clean architecture", "fast UIs", "shipping", "prompt engineering"],
+  workflow: "AI-assisted (Claude Code, multi-agent) with tests as guardrails",
+  openTo: ["full-time", "freelance", "remote"],
+};
+```
+
+### 🚀 What I do
+
+- **Ship whole products alone** – architecture, API, UI, payments, deploy, scale.
+- **Monetization** – subscriptions & one-time purchases with Stripe, RevenueCat, Lemon Squeezy (webhooks, entitlements, edge cases).
+- **AI features** – LLM integrations, heavy prompt engineering, prompt A/B testing.
+- **Performance & cost** – keeping things fast and cheap as traffic grows.
+
+### 🛠️ Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,redux,html,css,sass&perline=9" alt="front" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,django,mysql,postgres,mongodb,sqlite&perline=10" alt="back" /><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,terraform,vercel,vitest,jest,figma&perline=9" alt="tools" />
 </p>
 
-###
+<p align="center">
+  <img src="https://img.shields.io/badge/shadcn%2Fui-000?style=flat-square&logo=shadcnui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zustand-443e38?style=flat-square" />
+  <img src="https://img.shields.io/badge/Refine-0d1117?style=flat-square" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
+  <img src="https://img.shields.io/badge/RevenueCat-F25A5A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Lemon_Squeezy-FFC233?style=flat-square&logoColor=black" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nwyux&theme=radical&hide_langs_below=8" alt="nwyux" /></p>
+### 📌 Featured
+
+| Project | What | Stack |
+|---|---|---|
+| [**hrnet**](https://github.com/nwyux/hrnet) | Legacy jQuery HR app migrated to React · Lighthouse perf 94 → 100 | React 19 · TS · Zustand · Tailwind |
+| [**hrnet-modal**](https://github.com/nwyux/hrnet-modal) | Accessible, themeable modal published on npm as [`hrnet-modal-react-dark`](https://www.npmjs.com/package/hrnet-modal-react-dark) | React · TS |
+| [**argent-bank-front**](https://github.com/nwyux/argent-bank-front) | Banking app with JWT auth and global state | React · TS · Redux Toolkit |
+| [**SportSee**](https://github.com/nwyux/SportSee) | Fitness analytics dashboard with interactive charts | React · TS · Recharts · Tailwind |
+
+> Most of my professional work lives in private repos. Happy to walk through it in a call.
+
+<div align="center">
+<sub>currently: building, shipping, and probably refactoring something ⚡</sub>
+</div>
