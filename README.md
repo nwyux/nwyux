@@ -1,12 +1,11 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=hey%2C+I'm+Noah+%F0%9F%91%8B;full-stack+engineer;I+ship+SaaS+products+end+to+end;AI-assisted+dev+every+day" alt="Hey, I'm Noah" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=hey%2C+I'm+nwx+%F0%9F%91%8B;full-stack+engineer;front+%C2%B7+back+%C2%B7+infra+%C2%B7+AI;if+it+runs+on+the+web%2C+I+build+it" alt="hey, I'm nwx" />
 
-**Full-stack engineer** building products from the first commit to production.
+**Full-stack engineer** – from pixel-perfect UIs to APIs, databases, infra and AI.
 React · Next.js · TypeScript · Node · PHP · Python
 
 <a href="https://noahdrique.com"><img src="https://img.shields.io/badge/portfolio-1e1e2e?style=for-the-badge&logo=googlechrome&logoColor=a78bfa" alt="portfolio"/></a>
-<a href="https://linkedin.com/in/noah-drique"><img src="https://img.shields.io/badge/linkedin-1e1e2e?style=for-the-badge&logo=linkedin&logoColor=a78bfa" alt="linkedin"/></a>
 
 </div>
 
@@ -15,10 +14,11 @@ React · Next.js · TypeScript · Node · PHP · Python
 ### `$ whoami`
 
 ```ts
-const noah = {
+const nwx = {
   role: "Full-Stack Engineer",
-  shipped: "3 consumer AI SaaS · 1M+ registered users",
-  loves: ["clean architecture", "fast UIs", "shipping", "prompt engineering"],
+  builds: ["web apps", "APIs", "dashboards", "back-offices", "AI features", "payments", "infra"],
+  shipped: "products used by 1M+ registered users",
+  loves: ["clean architecture", "fast UIs", "solving messy problems", "prompt engineering"],
   workflow: "AI-assisted (Claude Code, multi-agent) with tests as guardrails",
   openTo: ["full-time", "freelance", "remote"],
 };
@@ -26,10 +26,12 @@ const noah = {
 
 ### 🚀 What I do
 
-- **Ship whole products alone** – architecture, API, UI, payments, deploy, scale.
-- **Monetization** – subscriptions & one-time purchases with Stripe, RevenueCat, Lemon Squeezy (webhooks, entitlements, edge cases).
-- **AI features** – LLM integrations, heavy prompt engineering, prompt A/B testing.
-- **Performance & cost** – keeping things fast and cheap as traffic grows.
+- **Front-end** – fast, accessible interfaces in React / Next.js, component-driven, pixel-careful.
+- **Back-end & data** – REST APIs and services in Node, PHP / Laravel and Python / Django, on MySQL, PostgreSQL or MongoDB.
+- **Infra & DevOps** – Docker, Terraform, CI/CD with GitHub Actions, performance and cost tuning.
+- **AI** – LLM integrations, heavy prompt engineering, prompt A/B testing.
+- **Payments** – Stripe, RevenueCat, Lemon Squeezy: subscriptions, one-time purchases, webhooks.
+- **End to end** – I can take a product alone from the first commit to production, or plug into a team.
 
 ### 🛠️ Stack
 
