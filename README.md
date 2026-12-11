@@ -28,17 +28,17 @@ const nwx = {
 
 - **Front-end** – fast, accessible interfaces in React / Next.js, component-driven, pixel-careful.
 - **Back-end & data** – REST APIs and services in Node, PHP / Laravel and Python / Django, on MySQL, PostgreSQL or MongoDB.
-- **Infra & DevOps** – Docker, Terraform, CI/CD with GitHub Actions, performance and cost tuning.
+- **Infra & DevOps** – Docker, Terraform, GCP, CI/CD with GitHub Actions, performance and cost tuning.
 - **AI** – LLM integrations, heavy prompt engineering, prompt A/B testing.
-- **Payments** – Stripe, RevenueCat, Lemon Squeezy: subscriptions, one-time purchases, webhooks.
+- **Payments** – Stripe, RevenueCat, Lemon Squeezy: subscriptions, one-time purchases, webhooks, or live Stripe data synced straight into Supabase, no webhook needed.
 - **End to end** – I can take a product alone from the first commit to production, or plug into a team.
 
 ### 🛠️ Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,redux,html,css,sass&perline=9" alt="front" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,django,mysql,postgres,mongodb,sqlite&perline=10" alt="back" /><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,terraform,vercel,vitest,jest,figma&perline=9" alt="tools" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,django,mysql,postgres,supabase,mongodb,sqlite&perline=11" alt="back" /><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,terraform,gcp,vercel,vitest,jest,figma&perline=10" alt="tools" />
 </p>
 
 <p align="center">
