@@ -25,7 +25,7 @@ const nwx = {
 };
 ```
 
-### 🚀 What I do
+### what I do
 
 - **Front-end** – fast, accessible interfaces in React / Next.js or Vue, component-driven, with smooth animations (GSAP, Framer).
 - **Back-end & data** – APIs and services in Node (Express, Fastify, Koa, AdonisJS), PHP / Laravel and Python / Django, on PostgreSQL, MySQL, MongoDB or Supabase, with Prisma.
@@ -35,7 +35,7 @@ const nwx = {
 - **Mobile** – iOS & Android apps with React Native and Expo, in-app subscriptions with RevenueCat.
 - **End to end** – I can take a product alone from the first commit to production, or plug into a team.
 
-### 🛠️ Stack
+### stack
 
 <table>
 <tr><td><b>Languages</b></td><td>
@@ -79,7 +79,7 @@ const nwx = {
 </td></tr>
 </table>
 
-### 🔒 Selected work
+### selected work
 
 > My best work lives in private repos (company and client code), so it isn't on this profile.
 > Here's a quick tour, and I'm happy to walk through the code and the decisions behind it on a call.
